@@ -1,0 +1,461 @@
+{
+  "version": "1.0.0",
+  "rss": "<LINK TO RSS FEED>",
+  "discord": {
+    "clientId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+    "smallImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+  },
+  "servers": [
+    {
+      "id": "nunseori-1.20.1",
+      "name": "웰컴 투 눈서리",
+      "description": "Minecraft 1.20.1 (Fabric v0.18.1)",
+      "icon": "https://github.com/mchdistro/nunseori/raw/main/server-icon.png",
+      "version": "1.0.0",
+      "address": "localhost:25565",
+      "minecraftVersion": "1.20.1",
+      "discord": {
+        "shortId": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageText": "<FILL IN OR REMOVE DISCORD OBJECT>",
+        "largeImageKey": "<FILL IN OR REMOVE DISCORD OBJECT>"
+      },
+      "mainServer": true,
+      "autoconnect": false,
+      "javaOptions": {
+        "supported": "=>21",
+        "suggestedMajor": 21,
+        "platformOptions": [
+          {
+            "platform": "win32",
+            "architecture": "x64",
+            "distribution": "TEMURIN"
+          }
+        ],
+        "ram": {
+          "minimum": 4096,
+          "recommended": 8192
+        }
+      },
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.18.1",
+          "name": "Fabric (fabric-loader)",
+          "type": "Fabric",
+          "artifact": {
+            "size": 1944103,
+            "MD5": "eee78db537e19297a4a5966bdad51291",
+            "url": "https://github.com/mchdistro/nunseori/raw/main/repo/lib/net/fabricmc/fabric-loader/0.18.1/fabric-loader-0.18.1.jar"
+          },
+          "subModules": [
+            {
+              "id": "1.20.1-fabric-0.18.1",
+              "name": "Fabric (version.json)",
+              "type": "VersionManifest",
+              "artifact": {
+                "size": 2847,
+                "MD5": "c319fa36024a86c0af6b00afd4796999",
+                "url": "https://github.com/mchdistro/nunseori/raw/main/repo/versions/1.20.1-fabric-0.18.1/1.20.1-fabric-0.18.1.json"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm:9.9",
+              "name": "Fabric (asm)",
+              "type": "Library",
+              "artifact": {
+                "size": 126122,
+                "MD5": "6d1dd0482c03a6dc1807d9d004456021",
+                "url": "https://github.com/mchdistro/nunseori/raw/main/repo/lib/org/ow2/asm/asm/9.9/asm-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-analysis:9.9",
+              "name": "Fabric (asm-analysis)",
+              "type": "Library",
+              "artifact": {
+                "size": 35149,
+                "MD5": "f07383cfbd50f097558341a03b8871e1",
+                "url": "https://github.com/mchdistro/nunseori/raw/main/repo/lib/org/ow2/asm/asm-analysis/9.9/asm-analysis-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-commons:9.9",
+              "name": "Fabric (asm-commons)",
+              "type": "Library",
+              "artifact": {
+                "size": 74348,
+                "MD5": "8103b3de8f48fb4c7f97efdaa46ce809",
+                "url": "https://github.com/mchdistro/nunseori/raw/main/repo/lib/org/ow2/asm/asm-commons/9.9/asm-commons-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-tree:9.9",
+              "name": "Fabric (asm-tree)",
+              "type": "Library",
+              "artifact": {
+                "size": 51947,
+                "MD5": "912eeaba1a63d574ffc66c651c7c6725",
+                "url": "https://github.com/mchdistro/nunseori/raw/main/repo/lib/org/ow2/asm/asm-tree/9.9/asm-tree-9.9.jar"
+              }
+            },
+            {
+              "id": "org.ow2.asm:asm-util:9.9",
+              "name": "Fabric (asm-util)",
+              "type": "Library",
+              "artifact": {
+                "size": 94565,
+                "MD5": "ef5e90e736cd09bc407c1d46a3faba0f",
+                "url": "https://github.com/mchdistro/nunseori/raw/main/repo/lib/org/ow2/asm/asm-util/9.9/asm-util-9.9.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:sponge-mixin:0.16.5+mixin.0.8.7",
+              "name": "Fabric (sponge-mixin)",
+              "type": "Library",
+              "artifact": {
+                "size": 1504519,
+                "MD5": "798c8c25fb84d91b384bdee442c249d7",
+                "url": "https://github.com/mchdistro/nunseori/raw/main/repo/lib/net/fabricmc/sponge-mixin/0.16.5+mixin.0.8.7/sponge-mixin-0.16.5+mixin.0.8.7.jar"
+              }
+            },
+            {
+              "id": "net.fabricmc:intermediary:1.20.1",
+              "name": "Fabric (intermediary)",
+              "type": "Library",
+              "artifact": {
+                "size": 573365,
+                "MD5": "3f4768ac751cac3418266d1d7aa15f55",
+                "url": "https://github.com/mchdistro/nunseori/raw/main/repo/lib/net/fabricmc/intermediary/1.20.1/intermediary-1.20.1.jar"
+              }
+            }
+          ]
+        },
+        {
+          "id": "com.afoxxvi:asteorbar:1.4.6@jar",
+          "name": "AsteorBar",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 1115780,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/asteorbar-fabric-1.20.1-1.4.6.jar",
+            "MD5": "6ce649c5f910fed9ff97cff89a1bd602"
+          }
+        },
+        {
+          "id": "dzwdz.chat_heads:chat_heads:0.13.13@jar",
+          "name": "Chat Heads",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 77137,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/chat_heads-0.13.13-fabric-1.20.jar",
+            "MD5": "f09b3efe399b01679f1051cc8cd3295f"
+          }
+        },
+        {
+          "id": "traben.entity_model_features:entity_model_features:3.0.7@jar",
+          "name": "Entity Model Features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 475520,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/entity_model_features_1.20.1-fabric-3.0.7.jar",
+            "MD5": "0d673084d186f7bbbd69a51edb23b8b9"
+          }
+        },
+        {
+          "id": "traben.entity_texture_features:entity_texture_features:7.0.6@jar",
+          "name": "Entity Texture Features",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 761884,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/entity_texture_features_1.20.1-fabric-7.0.6.jar",
+            "MD5": "441bdee910113a44436a0334d01398de"
+          }
+        },
+        {
+          "id": "generated.fabricmod:fabric-api:0.92.3+1.20.1@jar",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2107985,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/fabric-api-0.92.3+1.20.1.jar",
+            "MD5": "dc37eff29b709467379bc41ae4f721b4"
+          }
+        },
+        {
+          "id": "kr.cosine.simplef3:hqsimplef3:1.0.3@jar",
+          "name": "HQSimpleF3",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 80916,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/HQSimpleF3-1.0.0.jar",
+            "MD5": "6e7ed2075f73b1035f42696ee277de37"
+          }
+        },
+        {
+          "id": "generated.fabricmod:iris:1.7.5+mc1.20.1@jar",
+          "name": "Iris",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 2730664,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/iris-1.7.5+mc1.20.1.jar",
+            "MD5": "902528a82a843300ecf9027af9f8fb8c"
+          }
+        },
+        {
+          "id": "journeymap:journeymap:5.10.3@jar",
+          "name": "Journeymap",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 7209180,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/journeymap-1.20.1-5.10.3-fabric.jar",
+            "MD5": "4689aa2b7ae8126112e32a2069dc1040"
+          }
+        },
+        {
+          "id": "com.hyfata.najoan:koreanpatch:1.3.1-1.20.1@jar",
+          "name": "Korean Patch",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 39387,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/koreanpatch-1.3.1-1.20.1.jar",
+            "MD5": "6fdcbf1aadc8dcdf9d5673269417dc4c"
+          }
+        },
+        {
+          "id": "com.terraformersmc:modmenu:7.2.2@jar",
+          "name": "Mod Menu",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 721366,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/modmenu-7.2.2.jar",
+            "MD5": "2629511a2d3b141d9f2a24dc9685637e"
+          }
+        },
+        {
+          "id": "space.plague.chattimestamps:plagueschattimestamps:1.0.2+1.20@jar",
+          "name": "Plague's Chat Timestamps",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 17813,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/plagues-chat-timestamps-1.0.2+1.20.jar",
+            "MD5": "ad5bba406c59b14fbd6fa5f0859abf04"
+          }
+        },
+        {
+          "id": "su.plo.voice:plasmovoice:2.1.6@jar",
+          "name": "Plasmo Voice",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 12201776,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/plasmovoice-fabric-1.20.1-2.1.6.jar",
+            "MD5": "2d941bdf4fb04f311ffb24c0d49bc6cf"
+          }
+        },
+        {
+          "id": "me.jellysquid.mods:sodium:0.5.11+mc1.20.1@jar",
+          "name": "Sodium",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 968419,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/sodium-fabric-0.5.11+mc1.20.1.jar",
+            "MD5": "9880bae748957d1cb6c4de50c8e0452a"
+          }
+        },
+        {
+          "id": "kr.shihyeon:tabnametag:0.1.0+mc1.20@jar",
+          "name": "TabNameTag",
+          "type": "FabricMod",
+          "artifact": {
+            "size": 11030,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/fabricmods/required/tabnametag-fabric-0.1.0+mc1.20.jar",
+            "MD5": "efbe28182061f96223430c741d2fc260"
+          }
+        },
+        {
+          "id": "asteorbar.json5",
+          "name": "asteorbar.json5",
+          "type": "File",
+          "artifact": {
+            "size": 13230,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/config/asteorbar.json5",
+            "path": "config/asteorbar.json5"
+          }
+        },
+        {
+          "id": "options.txt",
+          "name": "options.txt",
+          "type": "File",
+          "artifact": {
+            "size": 5653,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/options.txt",
+            "path": "options.txt"
+          }
+        },
+        {
+          "id": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+          "name": "-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip",
+          "type": "File",
+          "artifact": {
+            "size": 321871,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/-1.21.2%20Fresh%20Moves%20v3.1%20(With%20Animated%20Eyes).zip",
+            "MD5": "9425263fea042911f13a1482f4c3f436",
+            "path": "resourcepacks/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip"
+          }
+        },
+        {
+          "id": "Bloom & Serenity UI.zip",
+          "name": "Bloom & Serenity UI.zip",
+          "type": "File",
+          "artifact": {
+            "size": 2592255,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/Bloom%20&%20Serenity%20UI.zip",
+            "MD5": "c7c921ea230178124019f0452db533a6",
+            "path": "resourcepacks/Bloom & Serenity UI.zip"
+          }
+        },
+        {
+          "id": "enchant icons 1.20 v1.3.zip",
+          "name": "enchant icons 1.20 v1.3.zip",
+          "type": "File",
+          "artifact": {
+            "size": 164822,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/enchant%20icons%201.20%20v1.3.zip",
+            "MD5": "00562749342d01db0b07176ea95d7734",
+            "path": "resourcepacks/enchant icons 1.20 v1.3.zip"
+          }
+        },
+        {
+          "id": "HQCoupon 리소스팩 (완전체).zip",
+          "name": "HQCoupon 리소스팩 (완전체).zip",
+          "type": "File",
+          "artifact": {
+            "size": 778575,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/HQCoupon%20%EB%A6%AC%EC%86%8C%EC%8A%A4%ED%8C%A9%20(%EC%99%84%EC%A0%84%EC%B2%B4).zip",
+            "MD5": "58044c2a3a43db4d4764f6e22b5ca758",
+            "path": "resourcepacks/HQCoupon 리소스팩 (완전체).zip"
+          }
+        },
+        {
+          "id": "HQPasswordDoor-ResourcePack-1.20.6+.zip",
+          "name": "HQPasswordDoor-ResourcePack-1.20.6+.zip",
+          "type": "File",
+          "artifact": {
+            "size": 77172,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/HQPasswordDoor-ResourcePack-1.20.6+.zip",
+            "MD5": "f5b70ba74060731b53fe51ecdc05d0e4",
+            "path": "resourcepacks/HQPasswordDoor-ResourcePack-1.20.6+.zip"
+          }
+        },
+        {
+          "id": "PinEngine_Resourcepack.zip",
+          "name": "PinEngine_Resourcepack.zip",
+          "type": "File",
+          "artifact": {
+            "size": 350615,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/PinEngine_Resourcepack.zip",
+            "MD5": "524ed6b267e6010731ebf1af7af78255",
+            "path": "resourcepacks/PinEngine_Resourcepack.zip"
+          }
+        },
+        {
+          "id": "pinpassword.zip",
+          "name": "pinpassword.zip",
+          "type": "File",
+          "artifact": {
+            "size": 322776,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/pinpassword.zip",
+            "MD5": "c568d9e9baaa0cfcb0e9475ca9255ec4",
+            "path": "resourcepacks/pinpassword.zip"
+          }
+        },
+        {
+          "id": "갈무리 폰트.zip",
+          "name": "갈무리 폰트.zip",
+          "type": "File",
+          "artifact": {
+            "size": 906795,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/%EA%B0%88%EB%AC%B4%EB%A6%AC%20%ED%8F%B0%ED%8A%B8.zip",
+            "MD5": "ce4f5d8daa6c448e25a563ea41ec144b",
+            "path": "resourcepacks/갈무리 폰트.zip"
+          }
+        },
+        {
+          "id": "강화 시스템.zip",
+          "name": "강화 시스템.zip",
+          "type": "File",
+          "artifact": {
+            "size": 334688,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/%EA%B0%95%ED%99%94%20%EC%8B%9C%EC%8A%A4%ED%85%9C.zip",
+            "MD5": "1876d93968f676319bffbd3dd84b155a",
+            "path": "resourcepacks/강화 시스템.zip"
+          }
+        },
+        {
+          "id": "데미지스킨.zip",
+          "name": "데미지스킨.zip",
+          "type": "File",
+          "artifact": {
+            "size": 124622,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/%EB%8D%B0%EB%AF%B8%EC%A7%80%EC%8A%A4%ED%82%A8.zip",
+            "MD5": "51b5bc255d9547197792cceafe30743b",
+            "path": "resourcepacks/데미지스킨.zip"
+          }
+        },
+        {
+          "id": "리소스팩2.zip",
+          "name": "리소스팩2.zip",
+          "type": "File",
+          "artifact": {
+            "size": 5111906,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/%EB%A6%AC%EC%86%8C%EC%8A%A4%ED%8C%A92.zip",
+            "MD5": "d07735dba03104b9cef3bc9ee871e5c7",
+            "path": "resourcepacks/리소스팩2.zip"
+          }
+        },
+        {
+          "id": "온리업1.zip",
+          "name": "온리업1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 44552,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/%EC%98%A8%EB%A6%AC%EC%97%851.zip",
+            "MD5": "efc35a544c492b5bb7aa05003c5e8cb5",
+            "path": "resourcepacks/온리업1.zip"
+          }
+        },
+        {
+          "id": "온리업2.zip",
+          "name": "온리업2.zip",
+          "type": "File",
+          "artifact": {
+            "size": 319057,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/resourcepacks/%EC%98%A8%EB%A6%AC%EC%97%852.zip",
+            "MD5": "ff2410a48352b501249f68ab26c728f7",
+            "path": "resourcepacks/온리업2.zip"
+          }
+        },
+        {
+          "id": "ComplementaryReimagined_r5.5.1.zip",
+          "name": "ComplementaryReimagined_r5.5.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 456328,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/shaderpacks/ComplementaryReimagined_r5.5.1.zip",
+            "MD5": "e49c87af1c2bb64337068f6928f06bff",
+            "path": "shaderpacks/ComplementaryReimagined_r5.5.1.zip"
+          }
+        },
+        {
+          "id": "ComplementaryUnbound_r5.5.1.zip",
+          "name": "ComplementaryUnbound_r5.5.1.zip",
+          "type": "File",
+          "artifact": {
+            "size": 456332,
+            "url": "https://github.com/mchdistro/nunseori/raw/main/servers/nunseori-1.20.1/files/shaderpacks/ComplementaryUnbound_r5.5.1.zip",
+            "MD5": "576ef06da170458879f3a03e685d487a",
+            "path": "shaderpacks/ComplementaryUnbound_r5.5.1.zip"
+          }
+        }
+      ]
+    }
+  ]
+}
